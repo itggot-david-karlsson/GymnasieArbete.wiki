@@ -1,0 +1,1 @@
+Applikationen är en hemsida för personer som inte är "mat-gurus" men vill laga god och varierad mat. 
